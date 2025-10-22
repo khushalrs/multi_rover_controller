@@ -1,0 +1,16 @@
+mavros:
+  ros__parameters:
+    use_sim_time: true
+    # TF publishing from local_position
+    tf:
+      send: true
+      frame_id: odom_rover1         # parent
+      child_frame_id: base_link_rover1
+      rate_limit: 50.0
+    local_position:
+      frame_id: odom_rover1
+      tf:
+        send: true
+        frame_id: odom_rover1
+        child_frame_id: base_link_rover1
+
